@@ -128,6 +128,7 @@ The repository is continuously updated as I solve new problems.
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Mayurhr/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Mayurhr/leetcode-python/tree/master/3875-construct-uniform-parity-array-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Mayurhr/DSA/tree/master/3898-find-the-degree-of-each-vertex) |
+| [3903-smallest-stable-index-i](https://github.com/Mayurhr/leetcode-python/tree/master/3903-smallest-stable-index-i) |
 | [3925-concatenate-array-with-reverse](https://github.com/Mayurhr/DSA/tree/master/3925-concatenate-array-with-reverse) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Mayurhr/leetcode-python/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 ## Two Pointers
@@ -213,6 +214,7 @@ The repository is continuously updated as I solve new problems.
 | [2873-maximum-value-of-an-ordered-triplet-i](https://github.com/Mayurhr/DSA/tree/master/2873-maximum-value-of-an-ordered-triplet-i) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/Mayurhr/leetcode-python/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Mayurhr/leetcode-python/tree/master/3364-minimum-positive-sum-subarray) |
+| [3903-smallest-stable-index-i](https://github.com/Mayurhr/leetcode-python/tree/master/3903-smallest-stable-index-i) |
 ## String
 |  |
 | ------- |
