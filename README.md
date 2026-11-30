@@ -34,7 +34,7 @@ The repository is continuously updated as I solve new problems.
 
 <!-- LEETCODE-STATS-START -->
 <p align="center">
-  🚀 <b>172 / 200 Problems Solved</b>
+  🚀 <b>173 / 200 Problems Solved</b>
 </p>
 
 <p align="center">
