@@ -111,6 +111,7 @@ The repository is continuously updated as I solve new problems.
 | [2395-find-subarrays-with-equal-sum](https://github.com/Mayurhr/leetcode-python/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2465-number-of-distinct-averages](https://github.com/Mayurhr/leetcode-python/tree/master/2465-number-of-distinct-averages) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Mayurhr/leetcode-python/tree/master/2549-count-distinct-numbers-on-board) |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Mayurhr/leetcode-python/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2706-buy-two-chocolates](https://github.com/Mayurhr/leetcode-python/tree/master/2706-buy-two-chocolates) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Mayurhr/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2873-maximum-value-of-an-ordered-triplet-i](https://github.com/Mayurhr/DSA/tree/master/2873-maximum-value-of-an-ordered-triplet-i) |
@@ -194,6 +195,7 @@ The repository is continuously updated as I solve new problems.
 | [2395-find-subarrays-with-equal-sum](https://github.com/Mayurhr/leetcode-python/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2465-number-of-distinct-averages](https://github.com/Mayurhr/leetcode-python/tree/master/2465-number-of-distinct-averages) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Mayurhr/leetcode-python/tree/master/2549-count-distinct-numbers-on-board) |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Mayurhr/leetcode-python/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Mayurhr/leetcode-python/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Mayurhr/DSA/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3668-restore-finishing-order](https://github.com/Mayurhr/DSA/tree/master/3668-restore-finishing-order) |
@@ -205,6 +207,7 @@ The repository is continuously updated as I solve new problems.
 | ------- |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/Mayurhr/leetcode-python/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Mayurhr/DSA/tree/master/2367-number-of-arithmetic-triplets) |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Mayurhr/leetcode-python/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Mayurhr/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2951-find-the-peaks](https://github.com/Mayurhr/leetcode-python/tree/master/2951-find-the-peaks) |
 ## Prefix Sum
