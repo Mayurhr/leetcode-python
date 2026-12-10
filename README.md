@@ -183,6 +183,7 @@ The repository is continuously updated as I solve new problems.
 | [0003-longest-substring-without-repeating-characters](https://github.com/Mayurhr/leetcode-python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Mayurhr/DSA/tree/master/0012-integer-to-roman) |
 | [0169-majority-element](https://github.com/Mayurhr/DSA/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/Mayurhr/leetcode-python/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Mayurhr/DSA/tree/master/0217-contains-duplicate) |
 | [0290-word-pattern](https://github.com/Mayurhr/DSA/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/Mayurhr/leetcode-python/tree/master/0349-intersection-of-two-arrays) |
@@ -230,6 +231,7 @@ The repository is continuously updated as I solve new problems.
 | [0032-longest-valid-parentheses](https://github.com/Mayurhr/leetcode-python/tree/master/0032-longest-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/Mayurhr/DSA/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/Mayurhr/leetcode-python/tree/master/0168-excel-sheet-column-title) |
+| [0205-isomorphic-strings](https://github.com/Mayurhr/leetcode-python/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/Mayurhr/DSA/tree/master/0290-word-pattern) |
 | [0459-repeated-substring-pattern](https://github.com/Mayurhr/DSA/tree/master/0459-repeated-substring-pattern) |
 | [0520-detect-capital](https://github.com/Mayurhr/DSA/tree/master/0520-detect-capital) |
