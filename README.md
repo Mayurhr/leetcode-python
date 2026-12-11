@@ -90,6 +90,7 @@ The repository is continuously updated as I solve new problems.
 | [0442-find-all-duplicates-in-an-array](https://github.com/Mayurhr/leetcode-python/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Mayurhr/leetcode-python/tree/master/0485-max-consecutive-ones) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Mayurhr/DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0781-rabbits-in-forest](https://github.com/Mayurhr/leetcode-python/tree/master/0781-rabbits-in-forest) |
 | [0877-stone-game](https://github.com/Mayurhr/DSA/tree/master/0877-stone-game) |
 | [0922-sort-array-by-parity-ii](https://github.com/Mayurhr/leetcode-python/tree/master/0922-sort-array-by-parity-ii) |
 | [0973-k-closest-points-to-origin](https://github.com/Mayurhr/leetcode-python/tree/master/0973-k-closest-points-to-origin) |
@@ -190,6 +191,7 @@ The repository is continuously updated as I solve new problems.
 | [0350-intersection-of-two-arrays-ii](https://github.com/Mayurhr/leetcode-python/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Mayurhr/leetcode-python/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0771-jewels-and-stones](https://github.com/Mayurhr/DSA/tree/master/0771-jewels-and-stones) |
+| [0781-rabbits-in-forest](https://github.com/Mayurhr/leetcode-python/tree/master/0781-rabbits-in-forest) |
 | [0791-custom-sort-string](https://github.com/Mayurhr/leetcode-python/tree/master/0791-custom-sort-string) |
 | [1207-unique-number-of-occurrences](https://github.com/Mayurhr/leetcode-python/tree/master/1207-unique-number-of-occurrences) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Mayurhr/DSA/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
@@ -282,6 +284,7 @@ The repository is continuously updated as I solve new problems.
 | [0189-rotate-array](https://github.com/Mayurhr/DSA/tree/master/0189-rotate-array) |
 | [0441-arranging-coins](https://github.com/Mayurhr/leetcode-python/tree/master/0441-arranging-coins) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Mayurhr/DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0781-rabbits-in-forest](https://github.com/Mayurhr/leetcode-python/tree/master/0781-rabbits-in-forest) |
 | [0836-rectangle-overlap](https://github.com/Mayurhr/DSA/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Mayurhr/DSA/tree/master/0877-stone-game) |
 | [0973-k-closest-points-to-origin](https://github.com/Mayurhr/leetcode-python/tree/master/0973-k-closest-points-to-origin) |
@@ -424,6 +427,7 @@ The repository is continuously updated as I solve new problems.
 ## Greedy
 |  |
 | ------- |
+| [0781-rabbits-in-forest](https://github.com/Mayurhr/leetcode-python/tree/master/0781-rabbits-in-forest) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Mayurhr/DSA/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Mayurhr/DSA/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Mayurhr/DSA/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
