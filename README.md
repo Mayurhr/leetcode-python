@@ -145,6 +145,7 @@ The repository is continuously updated as I solve new problems.
 | [0075-sort-colors](https://github.com/Mayurhr/leetcode-python/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Mayurhr/DSA/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Mayurhr/DSA/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Mayurhr/leetcode-python/tree/master/0202-happy-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Mayurhr/leetcode-python/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Mayurhr/leetcode-python/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0917-reverse-only-letters](https://github.com/Mayurhr/leetcode-python/tree/master/0917-reverse-only-letters) |
@@ -187,6 +188,7 @@ The repository is continuously updated as I solve new problems.
 | [0003-longest-substring-without-repeating-characters](https://github.com/Mayurhr/leetcode-python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Mayurhr/DSA/tree/master/0012-integer-to-roman) |
 | [0169-majority-element](https://github.com/Mayurhr/DSA/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/Mayurhr/leetcode-python/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Mayurhr/leetcode-python/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Mayurhr/DSA/tree/master/0217-contains-duplicate) |
 | [0290-word-pattern](https://github.com/Mayurhr/DSA/tree/master/0290-word-pattern) |
@@ -285,6 +287,7 @@ The repository is continuously updated as I solve new problems.
 | [0066-plus-one](https://github.com/Mayurhr/DSA/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/Mayurhr/leetcode-python/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/Mayurhr/DSA/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/Mayurhr/leetcode-python/tree/master/0202-happy-number) |
 | [0441-arranging-coins](https://github.com/Mayurhr/leetcode-python/tree/master/0441-arranging-coins) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Mayurhr/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0781-rabbits-in-forest](https://github.com/Mayurhr/leetcode-python/tree/master/0781-rabbits-in-forest) |
@@ -509,4 +512,8 @@ The repository is continuously updated as I solve new problems.
 | [0003-longest-substring-without-repeating-characters](https://github.com/Mayurhr/leetcode-python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Mayurhr/leetcode-python/tree/master/3364-minimum-positive-sum-subarray) |
 | [3634-minimum-removals-to-balance-array](https://github.com/Mayurhr/leetcode-python/tree/master/3634-minimum-removals-to-balance-array) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Mayurhr/leetcode-python/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
