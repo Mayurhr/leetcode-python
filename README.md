@@ -134,6 +134,7 @@ The repository is continuously updated as I solve new problems.
 | [3898-find-the-degree-of-each-vertex](https://github.com/Mayurhr/DSA/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3903-smallest-stable-index-i](https://github.com/Mayurhr/leetcode-python/tree/master/3903-smallest-stable-index-i) |
 | [3925-concatenate-array-with-reverse](https://github.com/Mayurhr/DSA/tree/master/3925-concatenate-array-with-reverse) |
+| [3940-limit-occurrences-in-sorted-array](https://github.com/Mayurhr/leetcode-python/tree/master/3940-limit-occurrences-in-sorted-array) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/Mayurhr/leetcode-python/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
 ## Two Pointers
 |  |
@@ -156,6 +157,7 @@ The repository is continuously updated as I solve new problems.
 | [2396-strictly-palindromic-number](https://github.com/Mayurhr/DSA/tree/master/2396-strictly-palindromic-number) |
 | [2465-number-of-distinct-averages](https://github.com/Mayurhr/leetcode-python/tree/master/2465-number-of-distinct-averages) |
 | [3794-reverse-string-prefix](https://github.com/Mayurhr/DSA/tree/master/3794-reverse-string-prefix) |
+| [3940-limit-occurrences-in-sorted-array](https://github.com/Mayurhr/leetcode-python/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Sorting
 |  |
 | ------- |
