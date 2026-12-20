@@ -89,6 +89,7 @@ The repository is continuously updated as I solve new problems.
 | [0350-intersection-of-two-arrays-ii](https://github.com/Mayurhr/leetcode-python/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Mayurhr/leetcode-python/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Mayurhr/leetcode-python/tree/master/0485-max-consecutive-ones) |
+| [0496-next-greater-element-i](https://github.com/Mayurhr/leetcode-python/tree/master/0496-next-greater-element-i) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Mayurhr/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0781-rabbits-in-forest](https://github.com/Mayurhr/leetcode-python/tree/master/0781-rabbits-in-forest) |
 | [0877-stone-game](https://github.com/Mayurhr/DSA/tree/master/0877-stone-game) |
@@ -197,6 +198,7 @@ The repository is continuously updated as I solve new problems.
 | [0349-intersection-of-two-arrays](https://github.com/Mayurhr/leetcode-python/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Mayurhr/leetcode-python/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Mayurhr/leetcode-python/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/Mayurhr/leetcode-python/tree/master/0496-next-greater-element-i) |
 | [0771-jewels-and-stones](https://github.com/Mayurhr/DSA/tree/master/0771-jewels-and-stones) |
 | [0781-rabbits-in-forest](https://github.com/Mayurhr/leetcode-python/tree/master/0781-rabbits-in-forest) |
 | [0791-custom-sort-string](https://github.com/Mayurhr/leetcode-python/tree/master/0791-custom-sort-string) |
@@ -274,6 +276,7 @@ The repository is continuously updated as I solve new problems.
 | [0020-valid-parentheses](https://github.com/Mayurhr/DSA/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Mayurhr/leetcode-python/tree/master/0032-longest-valid-parentheses) |
 | [0155-min-stack](https://github.com/Mayurhr/DSA/tree/master/0155-min-stack) |
+| [0496-next-greater-element-i](https://github.com/Mayurhr/leetcode-python/tree/master/0496-next-greater-element-i) |
 | [1598-crawler-log-folder](https://github.com/Mayurhr/leetcode-python/tree/master/1598-crawler-log-folder) |
 ## String Matching
 |  |
@@ -518,4 +521,8 @@ The repository is continuously updated as I solve new problems.
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Mayurhr/leetcode-python/tree/master/0202-happy-number) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/Mayurhr/leetcode-python/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
