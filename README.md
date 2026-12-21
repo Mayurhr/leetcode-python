@@ -112,6 +112,7 @@ The repository is continuously updated as I solve new problems.
 | [2367-number-of-arithmetic-triplets](https://github.com/Mayurhr/DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/Mayurhr/leetcode-python/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2465-number-of-distinct-averages](https://github.com/Mayurhr/leetcode-python/tree/master/2465-number-of-distinct-averages) |
+| [2475-number-of-unequal-triplets-in-array](https://github.com/Mayurhr/leetcode-python/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Mayurhr/leetcode-python/tree/master/2549-count-distinct-numbers-on-board) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Mayurhr/leetcode-python/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Mayurhr/leetcode-python/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
@@ -178,6 +179,7 @@ The repository is continuously updated as I solve new problems.
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Mayurhr/DSA/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Mayurhr/DSA/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2465-number-of-distinct-averages](https://github.com/Mayurhr/leetcode-python/tree/master/2465-number-of-distinct-averages) |
+| [2475-number-of-unequal-triplets-in-array](https://github.com/Mayurhr/leetcode-python/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Mayurhr/leetcode-python/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2706-buy-two-chocolates](https://github.com/Mayurhr/leetcode-python/tree/master/2706-buy-two-chocolates) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/Mayurhr/leetcode-python/tree/master/2971-find-polygon-with-the-largest-perimeter) |
@@ -207,6 +209,7 @@ The repository is continuously updated as I solve new problems.
 | [2367-number-of-arithmetic-triplets](https://github.com/Mayurhr/DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/Mayurhr/leetcode-python/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2465-number-of-distinct-averages](https://github.com/Mayurhr/leetcode-python/tree/master/2465-number-of-distinct-averages) |
+| [2475-number-of-unequal-triplets-in-array](https://github.com/Mayurhr/leetcode-python/tree/master/2475-number-of-unequal-triplets-in-array) |
 | [2549-count-distinct-numbers-on-board](https://github.com/Mayurhr/leetcode-python/tree/master/2549-count-distinct-numbers-on-board) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Mayurhr/leetcode-python/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Mayurhr/leetcode-python/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
