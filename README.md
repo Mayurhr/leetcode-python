@@ -78,6 +78,7 @@ The repository is continuously updated as I solve new problems.
 | [0027-remove-element](https://github.com/Mayurhr/DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Mayurhr/DSA/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/Mayurhr/leetcode-python/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/Mayurhr/leetcode-python/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/Mayurhr/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Mayurhr/leetcode-python/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Mayurhr/DSA/tree/master/0088-merge-sorted-array) |
@@ -164,6 +165,7 @@ The repository is continuously updated as I solve new problems.
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Mayurhr/DSA/tree/master/0016-3sum-closest) |
+| [0049-group-anagrams](https://github.com/Mayurhr/leetcode-python/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/Mayurhr/leetcode-python/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Mayurhr/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/Mayurhr/DSA/tree/master/0169-majority-element) |
@@ -192,6 +194,7 @@ The repository is continuously updated as I solve new problems.
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Mayurhr/leetcode-python/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/Mayurhr/DSA/tree/master/0012-integer-to-roman) |
+| [0049-group-anagrams](https://github.com/Mayurhr/leetcode-python/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Mayurhr/DSA/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Mayurhr/leetcode-python/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Mayurhr/leetcode-python/tree/master/0205-isomorphic-strings) |
@@ -243,6 +246,7 @@ The repository is continuously updated as I solve new problems.
 | [0020-valid-parentheses](https://github.com/Mayurhr/DSA/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Mayurhr/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/Mayurhr/leetcode-python/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/Mayurhr/leetcode-python/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Mayurhr/DSA/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/Mayurhr/leetcode-python/tree/master/0168-excel-sheet-column-title) |
 | [0205-isomorphic-strings](https://github.com/Mayurhr/leetcode-python/tree/master/0205-isomorphic-strings) |
