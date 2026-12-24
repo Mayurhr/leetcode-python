@@ -125,6 +125,7 @@ The repository is continuously updated as I solve new problems.
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Mayurhr/leetcode-python/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [2951-find-the-peaks](https://github.com/Mayurhr/leetcode-python/tree/master/2951-find-the-peaks) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/Mayurhr/leetcode-python/tree/master/2971-find-polygon-with-the-largest-perimeter) |
+| [3127-make-a-square-with-the-same-color](https://github.com/Mayurhr/leetcode-python/tree/master/3127-make-a-square-with-the-same-color) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Mayurhr/leetcode-python/tree/master/3364-minimum-positive-sum-subarray) |
 | [3452-sum-of-good-numbers](https://github.com/Mayurhr/leetcode-python/tree/master/3452-sum-of-good-numbers) |
 | [3467-transform-array-by-parity](https://github.com/Mayurhr/DSA/tree/master/3467-transform-array-by-parity) |
@@ -230,6 +231,7 @@ The repository is continuously updated as I solve new problems.
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/Mayurhr/leetcode-python/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Mayurhr/DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2951-find-the-peaks](https://github.com/Mayurhr/leetcode-python/tree/master/2951-find-the-peaks) |
+| [3127-make-a-square-with-the-same-color](https://github.com/Mayurhr/leetcode-python/tree/master/3127-make-a-square-with-the-same-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -409,6 +411,7 @@ The repository is continuously updated as I solve new problems.
 | [0733-flood-fill](https://github.com/Mayurhr/leetcode-python/tree/master/0733-flood-fill) |
 | [1672-richest-customer-wealth](https://github.com/Mayurhr/DSA/tree/master/1672-richest-customer-wealth) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/Mayurhr/leetcode-python/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
+| [3127-make-a-square-with-the-same-color](https://github.com/Mayurhr/leetcode-python/tree/master/3127-make-a-square-with-the-same-color) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Mayurhr/DSA/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Simulation
 |  |
