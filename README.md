@@ -111,6 +111,7 @@ The repository is continuously updated as I solve new problems.
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Mayurhr/DSA/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Mayurhr/leetcode-python/tree/master/2073-time-needed-to-buy-tickets) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/Mayurhr/DSA/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2248-intersection-of-multiple-arrays](https://github.com/Mayurhr/leetcode-python/tree/master/2248-intersection-of-multiple-arrays) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Mayurhr/DSA/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Mayurhr/DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/Mayurhr/leetcode-python/tree/master/2395-find-subarrays-with-equal-sum) |
@@ -182,6 +183,7 @@ The repository is continuously updated as I solve new problems.
 | [0973-k-closest-points-to-origin](https://github.com/Mayurhr/leetcode-python/tree/master/0973-k-closest-points-to-origin) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Mayurhr/leetcode-python/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Mayurhr/DSA/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2248-intersection-of-multiple-arrays](https://github.com/Mayurhr/leetcode-python/tree/master/2248-intersection-of-multiple-arrays) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Mayurhr/DSA/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2465-number-of-distinct-averages](https://github.com/Mayurhr/leetcode-python/tree/master/2465-number-of-distinct-averages) |
 | [2475-number-of-unequal-triplets-in-array](https://github.com/Mayurhr/leetcode-python/tree/master/2475-number-of-unequal-triplets-in-array) |
@@ -211,6 +213,7 @@ The repository is continuously updated as I solve new problems.
 | [0781-rabbits-in-forest](https://github.com/Mayurhr/leetcode-python/tree/master/0781-rabbits-in-forest) |
 | [0791-custom-sort-string](https://github.com/Mayurhr/leetcode-python/tree/master/0791-custom-sort-string) |
 | [1207-unique-number-of-occurrences](https://github.com/Mayurhr/leetcode-python/tree/master/1207-unique-number-of-occurrences) |
+| [2248-intersection-of-multiple-arrays](https://github.com/Mayurhr/leetcode-python/tree/master/2248-intersection-of-multiple-arrays) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Mayurhr/DSA/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2367-number-of-arithmetic-triplets](https://github.com/Mayurhr/DSA/tree/master/2367-number-of-arithmetic-triplets) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/Mayurhr/leetcode-python/tree/master/2395-find-subarrays-with-equal-sum) |
@@ -379,6 +382,7 @@ The repository is continuously updated as I solve new problems.
 | [0169-majority-element](https://github.com/Mayurhr/DSA/tree/master/0169-majority-element) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Mayurhr/DSA/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1854-maximum-population-year](https://github.com/Mayurhr/DSA/tree/master/1854-maximum-population-year) |
+| [2248-intersection-of-multiple-arrays](https://github.com/Mayurhr/leetcode-python/tree/master/2248-intersection-of-multiple-arrays) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Mayurhr/leetcode-python/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3467-transform-array-by-parity](https://github.com/Mayurhr/DSA/tree/master/3467-transform-array-by-parity) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/Mayurhr/DSA/tree/master/3541-find-most-frequent-vowel-and-consonant) |
