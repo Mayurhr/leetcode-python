@@ -35,11 +35,11 @@ The repository is continuously updated as I solve new problems.
 
 <!-- LEETCODE-STATS-START -->
 <p align="center">
-  🚀 <b>205 / 200 Problems Solved</b>
+  🚀 <b>205 / 2000 Problems Solved</b>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/20-Completed-2ea043?style=for-the-badge" /> <img src="https://img.shields.io/badge/50-Completed-2ea043?style=for-the-badge" /> <img src="https://img.shields.io/badge/75-Completed-2ea043?style=for-the-badge" /> <img src="https://img.shields.io/badge/100-Completed-2ea043?style=for-the-badge" /> <img src="https://img.shields.io/badge/150-Completed-2ea043?style=for-the-badge" /> <img src="https://img.shields.io/badge/200-Completed-2ea043?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/100-Completed-2ea043?style=for-the-badge" /> <img src="https://img.shields.io/badge/150-Completed-2ea043?style=for-the-badge" /> <img src="https://img.shields.io/badge/200-Completed-2ea043?style=for-the-badge" /> <img src="https://img.shields.io/badge/250-Target-red?style=for-the-badge" /> <img src="https://img.shields.io/badge/300-Target-red?style=for-the-badge" /> <img src="https://img.shields.io/badge/400-Target-red?style=for-the-badge" /> <img src="https://img.shields.io/badge/500-Target-red?style=for-the-badge" /> <img src="https://img.shields.io/badge/750-Target-red?style=for-the-badge" /> <img src="https://img.shields.io/badge/1000-Target-red?style=for-the-badge" /> <img src="https://img.shields.io/badge/1500-Target-red?style=for-the-badge" /> <img src="https://img.shields.io/badge/2000-Target-red?style=for-the-badge" />
 </p>
 <!-- LEETCODE-STATS-END -->
 
