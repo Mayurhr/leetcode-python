@@ -379,6 +379,7 @@ The repository is continuously updated as I solve new problems.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Mayurhr/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/Mayurhr/leetcode-python/tree/master/0023-merge-k-sorted-lists) |
 | [0169-majority-element](https://github.com/Mayurhr/DSA/tree/master/0169-majority-element) |
 | [0973-k-closest-points-to-origin](https://github.com/Mayurhr/leetcode-python/tree/master/0973-k-closest-points-to-origin) |
 ## Counting
@@ -489,6 +490,7 @@ The repository is continuously updated as I solve new problems.
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Mayurhr/leetcode-python/tree/master/0023-merge-k-sorted-lists) |
 | [0973-k-closest-points-to-origin](https://github.com/Mayurhr/leetcode-python/tree/master/0973-k-closest-points-to-origin) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/Mayurhr/DSA/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Z Algorithm
@@ -555,4 +557,16 @@ The repository is continuously updated as I solve new problems.
 |  |
 | ------- |
 | [2073-time-needed-to-buy-tickets](https://github.com/Mayurhr/leetcode-python/tree/master/2073-time-needed-to-buy-tickets) |
+## Linked List
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Mayurhr/leetcode-python/tree/master/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Mayurhr/leetcode-python/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Mayurhr/leetcode-python/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
